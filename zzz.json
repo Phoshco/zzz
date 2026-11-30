@@ -839,6 +839,18 @@
         "image": "zzz/ZZZ/Cecilia.png",
         "pmx": "Cecilia.pmx"
     },
+    {
+        "id": 30000080,
+		"name": "Storyteller",
+        "weaponType": "Universal",
+        "element": "Universal",
+        "gender": "Female",
+        "region": "Universal",
+        "rarity": 6,
+        "directory": "zzz/chars/Storyteller",
+        "image": "zzz/ZZZ/Storyteller.png",
+        "pmx": "Storyteller.pmx"
+    },
 	{
         "id": 3000000,
 		"name": "Asha",
