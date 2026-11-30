@@ -811,7 +811,7 @@
         "gender": "Female",
         "region": "Universal",
         "rarity": 5,
-        "directory": "zzz/chars/Robin",
+        "directory": "zzz/chars/Robin/Robin",
         "image": "zzz/ZZZ/Robin.png",
         "pmx": "Robin.pmx"
     },
@@ -826,6 +826,18 @@
         "directory": "zzz/chars/Kafka",
         "image": "zzz/ZZZ/Kafka.png",
         "pmx": "Kafka.mmd.pmx"
+    },
+    {
+        "id": 30000069,
+		"name": "Cecilia",
+        "weaponType": "Support",
+        "element": "Wind",
+        "gender": "Female",
+        "region": "Angels of Delusion",
+        "rarity": 5,
+        "directory": "zzz/chars/Cecilia",
+        "image": "zzz/ZZZ/Cecilia.png",
+        "pmx": "Cecilia.pmx"
     },
 	{
         "id": 3000000,
@@ -925,18 +937,6 @@
     },
     {
         "id": 3000008,
-		"name": "Cecilia",
-        "weaponType": "Universal",
-        "element": "Universal",
-        "gender": "Female",
-        "region": "Universal",
-        "rarity": 6,
-        "directory": "zzz/chars/Cecilia",
-        "image": "zzz/ZZZ/Cecilia.png",
-        "pmx": "Cecilia.pmx"
-    },
-    {
-        "id": 3000009,
 		"name": "Kasa",
         "weaponType": "Universal",
         "element": "Universal",
