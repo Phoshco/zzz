@@ -538,5 +538,17 @@
         "directory": "zzz/chars/Dracaene/Dracaene_Moonlit",
         "image": "zzz/ZZZ/Dracaene.png",
         "pmx": "Dracaene.mmd.pmx"
+    },
+	{
+        "id": 30000067,
+		"name": "Robin (ZZZ)",
+        "weaponType": "Defense",
+        "element": "Ether",
+        "gender": "Female",
+        "region": "Universal",
+        "rarity": 5,
+        "directory": "zzz/chars/Robin/Robin_Cosmic",
+        "image": "zzz/ZZZ/Robin.png",
+        "pmx": "Robin.pmx"
     }
 ]
