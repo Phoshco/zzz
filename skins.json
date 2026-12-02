@@ -477,7 +477,7 @@
         "rarity": 6,
         "directory": "zzz/chars/Lindverne/Lindverne_skin",
         "image": "zzz/ZZZ/Lindverne.png",
-        "pmx": "Lindverne.mmd.pmx"
+        "pmx": "Lindverne.pmx"
     },
 	{
         "id": 30000063,
@@ -537,7 +537,7 @@
         "rarity": 6,
         "directory": "zzz/chars/Dracaene/Dracaene_Moonlit",
         "image": "zzz/ZZZ/Dracaene.png",
-        "pmx": "Dracaene.mmd.pmx"
+        "pmx": "Dracaene.pmx"
     },
 	{
         "id": 30000067,
