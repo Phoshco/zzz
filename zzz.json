@@ -809,7 +809,7 @@
         "weaponType": "Defense",
         "element": "Ether",
         "gender": "Female",
-        "region": "Universal",
+        "region": "Unknown Realm",
         "rarity": 5,
         "directory": "zzz/chars/Robin/Robin",
         "image": "zzz/ZZZ/Robin.png",
@@ -821,7 +821,7 @@
         "weaponType": "Anomaly",
         "element": "Electric",
         "gender": "Female",
-        "region": "Universal",
+        "region": "Unknown Realm",
         "rarity": 5,
         "directory": "zzz/chars/Kafka",
         "image": "zzz/ZZZ/Kafka.png",
@@ -838,6 +838,18 @@
         "directory": "zzz/chars/Cecilia",
         "image": "zzz/ZZZ/Cecilia.png",
         "pmx": "Cecilia.pmx"
+    },
+	{
+        "id": 30000070,
+		"name": "Hugie",
+        "weaponType": "Rupture",
+        "element": "Electric",
+        "gender": "Female",
+        "region": "Ridu Times",
+        "rarity": 5,
+        "directory": "zzz/chars/Hugie",
+        "image": "zzz/ZZZ/Hugie.png",
+        "pmx": "Hugie.mmd.pmx"
     },
     {
         "id": 30000080,
